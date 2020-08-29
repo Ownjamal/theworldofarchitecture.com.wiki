@@ -1,4 +1,3 @@
-Welcome to the theworldofarchitecture.com wiki!
 <!DOCTYPE html>
 <html>
 <head>
@@ -24,7 +23,7 @@ The architectural concept, which can be described as an: idea, notion, opinion, 
 </h3></p>
 <p><h3>
 An example of a concept is the concept of Burj Khalifa as shown: 
-<img src="C:\Users\user\Desktop\personal project\burj.jpg" alt="Burj" width="499" height="368" style="float:right;margin-left:10px; margin-bottom:5px; border:solid black 1px">
+<img src="C:\Users\user\Desktop\personal project\burj.jpg" alt="burj" width="499" height="368" style="float:right;margin-left:10px; margin-bottom:5px; border:solid black 1px">
 <p><h3>The design of Burj Khalifa is derived from geometries of the desert flower, which is indigenous to the region, and the patterning systems embodied in Islamic architecture.
 The tower massing is organized around a central core with three wings. Each wing consists of four bays.
 <br> <br>
